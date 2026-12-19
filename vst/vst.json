@@ -1,4 +1,5 @@
 {
+ "browser_images": "../browser_images",
  "name": "Daemon",
  "vendor": "sd88me",
  "uid": "DaMn",
