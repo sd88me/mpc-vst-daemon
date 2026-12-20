@@ -1,11 +1,13 @@
 [
  {
+  "id": "daemon",
   "version": "1.0.0",
   "device": "Akai Force",
   "firmware": "3.9.1",
   "date": "2026-10-21"
  },
  {
+  "id": "daemon",
   "version": "1.0.1",
   "device": "Akai Force",
   "firmware": "MPC OS 3.9.1",
